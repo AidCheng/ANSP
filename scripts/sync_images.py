@@ -50,20 +50,28 @@ def save_json(path,obj):
     tmp=path.with_suffix(path.suffix+'.tmp'); tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n'); tmp.replace(path)
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--html',help='Use previously saved source HTML (must match the data revision)'); ap.add_argument('--delay',type=float,default=0.3); ap.add_argument('--offline',action='store_true',help='Only reuse verified cached images');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--html',action='append',help='Saved HTML; repeat in metadata sourcePages order (revisions must match)'); ap.add_argument('--delay',type=float,default=0.3); ap.add_argument('--offline',action='store_true',help='Only reuse verified cached images');args=ap.parse_args()
     directory=ROOT/'public/data'; bonds=json.loads((directory/'bonds.json').read_text()); operators=json.loads((directory/'operators.json').read_text()); meta=json.loads((directory/'metadata.json').read_text())
-    page=meta['sourcePages'][0]; revision=page['revisionId']
-    if not isinstance(revision,int): raise ValueError('Data revision is not available')
-    url=page['url']+'?oldid='+str(revision)
-    html=Path(args.html).read_text() if args.html else read_url(url).decode('utf-8')
-    mapping,errors=extract(html,bonds,operators,revision)
+    pages=meta['sourcePages']
+    if args.html and len(args.html)!=len(pages):
+        raise ValueError('Provide one HTML file per source page, in metadata order')
+    mapping={}; errors=[]
+    for index,page in enumerate(pages):
+        revision=page['revisionId']
+        if not isinstance(revision,int): raise ValueError('Data revision is not available')
+        url=page['url']+'?oldid='+str(revision)
+        html=Path(args.html[index]).read_text() if args.html else read_url(url).decode('utf-8')
+        page_bonds=[b for b in bonds if b['sourceUrl']==page['url']]
+        page_operators=[o for o in operators if o['sourceUrl']==page['url']]
+        found,issues=extract(html,page_bonds,page_operators,revision)
+        mapping.update(found); errors.extend(issues)
     previous_path=ROOT/'data/reports/images.json'
     previous=json.loads(previous_path.read_text()) if previous_path.exists() else {}
     cached=dict(previous.get('files',{})); files={}; resolved={}; downloads={}
     progress_path=ROOT/'.cache/image-progress.json'
     if progress_path.exists():
         progress=json.loads(progress_path.read_text())
-        if progress.get('revisionId')==revision: cached.update(progress.get('files',{}))
+        if progress.get('sourcePages')==pages: cached.update(progress.get('files',{}))
     progress_path.parent.mkdir(parents=True,exist_ok=True)
     # Reuse verified identical source images across dataset IDs, without carrying
     # old dataset entries into the new report.
@@ -88,7 +96,7 @@ def main():
             destination=ROOT/'public'/path; destination.parent.mkdir(parents=True,exist_ok=True); tmp=destination.with_suffix(destination.suffix+'.tmp'); tmp.write_bytes(content); tmp.replace(destination)
             resolved[key]=downloads[image_url]=(path,digest)
             cached[key]={'path':path,'url':image_url,'sha256':digest}
-            save_json(progress_path,{'revisionId':revision,'files':cached})
+            save_json(progress_path,{'sourcePages':pages,'files':cached})
             print(f'{key}: {path}',flush=True)
         except Exception as e: errors.append({'key':key,'url':image_url,'reason':str(e)}); print(f'{key}: {e}',file=sys.stderr,flush=True)
         time.sleep(max(0.3,args.delay))
@@ -101,7 +109,7 @@ def main():
         if key in resolved: o['avatarPath']=resolved[key][0]
     meta['counts']['missingAvatars']=sum(not o.get('avatarPath') or not (ROOT/'public'/o['avatarPath']).is_file() for o in operators)
     for n,obj in [('bonds',bonds),('operators',operators),('metadata',meta)]: save_json(directory/(n+'.json'),obj)
-    report={'revisionId':revision,'pageUrl':page['url'],'files':files,'errors':errors,'counts':{'icons':sum(bool(b.get('iconPath')) and (ROOT/'public'/b['iconPath']).is_file() for b in bonds),'operatorsWithAvatars':len(operators)-meta['counts']['missingAvatars'],'missingAvatars':meta['counts']['missingAvatars']}}
+    report={'sourcePages':pages,'files':files,'errors':errors,'counts':{'icons':sum(bool(b.get('iconPath')) and (ROOT/'public'/b['iconPath']).is_file() for b in bonds),'operatorsWithAvatars':len(operators)-meta['counts']['missingAvatars'],'missingAvatars':meta['counts']['missingAvatars']}}
     save_json(previous_path,report)
     sync_path=ROOT/'data/reports/sync.json'
     if sync_path.exists():

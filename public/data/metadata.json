@@ -3,15 +3,19 @@
   "displayName": "卫戍协议·规程",
   "sourcePages": [
     {
-      "url": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95",
-      "revisionId": 450591
+      "url": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E7%9B%9F%E7%BA%A6%E6%8A%A5%E5%91%8A",
+      "revisionId": 456456
+    },
+    {
+      "url": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93",
+      "revisionId": 456741
     }
   ],
-  "fetchedAt": "2026-11-17T05:11:19.154223+00:00",
-  "parserVersion": "1.0",
+  "fetchedAt": "2026-12-03T16:26:55.598950+00:00",
+  "parserVersion": "1.1",
   "counts": {
     "bonds": 26,
-    "operators": 143,
-    "missingAvatars": 0
+    "operators": 144,
+    "missingAvatars": 3
   }
 }

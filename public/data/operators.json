@@ -14,7 +14,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<进入休整期时>转化2层【乌萨斯】临时层数为固定层数",
     "eliteTrait": "<进入休整期时>转化4层【乌萨斯】临时层数为固定层数",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4053b17b3b50a00b",
@@ -29,9 +29,9 @@
       "7b627e62975cd226"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+1（每回合至多叠加2层）",
-    "eliteTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+2（每回合至多叠加4层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+3（每回合至多叠加3层）",
+    "eliteTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+6（每回合至多叠加6层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "e2bde0c12dfc68d6",
@@ -42,11 +42,13 @@
     "coreBondIds": [
       "ed8adb775b1976c8"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "13f97cb5baa4b5cb"
+    ],
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【阿戈尔】层数+1（每回合至多叠加1层）",
     "eliteTrait": "<战斗中>部署时使已激活的【阿戈尔】层数+2（每回合至多叠加2层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "673c049303abf5a5",
@@ -63,7 +65,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【卡西米尔】层数+1（每回合至多叠加2层）",
     "eliteTrait": "<战斗中>部署时使已激活的【卡西米尔】层数+2（每回合至多叠加4层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7378d92f79830453",
@@ -76,9 +78,9 @@
     ],
     "additionalBondIds": [],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【维多利亚】层数+1",
-    "eliteTrait": "<休整期结束时>使已激活的【维多利亚】层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【维多利亚】层数+3",
+    "eliteTrait": "<休整期结束时>使已激活的【维多利亚】层数+6",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "61c337d1efb9d850",
@@ -92,10 +94,10 @@
     "additionalBondIds": [
       "cdeb08838442c081"
     ],
-    "traitType": "作战能力",
-    "normalTrait": "<战斗中>对每名敌人首次造成伤害时使目标陷入2秒寒冷",
-    "eliteTrait": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "单次叠加",
+    "normalTrait": "<获得时>【谢拉格】层数+1（每次触发后升级，至多叠加8层）",
+    "eliteTrait": null,
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "69b538966e6701ef",
@@ -110,7 +112,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【精准】层数+2",
     "eliteTrait": "<获得时>【精准】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c77b9a413bd0cc9f",
@@ -123,9 +125,9 @@
     ],
     "additionalBondIds": [],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】层数+2",
-    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】层数+3",
+    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】层数+6",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4898ec24924343d6",
@@ -135,12 +137,13 @@
     "avatarPath": "avatars/abf25aa0c74333046817ba8e.png",
     "coreBondIds": [],
     "additionalBondIds": [
-      "73e912dcad85d7c1"
+      "73e912dcad85d7c1",
+      "ff1d8cb95582c06e"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【奥术】层数+1",
-    "eliteTrait": "<休整期结束时>使已激活的【奥术】层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【奥术】【灵巧】层数+1",
+    "eliteTrait": "<休整期结束时>使已激活的【奥术】【灵巧】层数+2",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a0d65b2155c03b40",
@@ -156,7 +159,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【坚守】【不屈】层数+1",
     "eliteTrait": "<获得时>【坚守】【不屈】层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "eac32f751eed9baf",
@@ -171,7 +174,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使当前已激活且层数最多的盟约层数+1（此干员在整备区也生效）",
     "eliteTrait": "<休整期结束时>使当前已激活且层数最多的盟约层数+2（此干员在整备区也生效）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4f68806848f8d28d",
@@ -184,9 +187,9 @@
       "7c519f93ee535d45"
     ],
     "traitType": "作战能力",
-    "normalTrait": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
-    "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>攻击力和生命上限+25%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+    "eliteTrait": "<战斗中>攻击力和生命上限+50%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "1b9bdfe6f4097536",
@@ -201,7 +204,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【灵巧】层数+2",
     "eliteTrait": "<获得时>【灵巧】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5558fb72baff2ee9",
@@ -212,11 +215,13 @@
     "coreBondIds": [
       "1fddc5a562ee1fbe"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "cdeb08838442c081"
+    ],
     "traitType": "单次叠加",
-    "normalTrait": "<获得时>【炎】层数+2",
-    "eliteTrait": "<获得时>【炎】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<获得时>【炎】【坚守】层数+2",
+    "eliteTrait": "<获得时>【炎】【坚守】层数+4",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "0502303fb23f6595",
@@ -228,10 +233,10 @@
     "additionalBondIds": [
       "a4768faecb385ed9"
     ],
-    "traitType": "单次叠加",
-    "normalTrait": "<获得时>【聚合】层数+2",
-    "eliteTrait": "<获得时>【聚合】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "整备能力",
+    "normalTrait": "<售出时>下回合额外获得1资金",
+    "eliteTrait": "<售出时>下回合额外获得2资金",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "fb0f912b2e73770d",
@@ -246,7 +251,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗开始时>使已激活的【乌萨斯】临时层数+4",
     "eliteTrait": "<战斗开始时>使已激活的【乌萨斯】临时层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "59d7b2aa582bfa06",
@@ -256,12 +261,13 @@
     "avatarPath": "avatars/cf622e9edb765778f0efc1e6.png",
     "coreBondIds": [],
     "additionalBondIds": [
-      "758dc22908d4a313"
+      "758dc22908d4a313",
+      "ff1d8cb95582c06e"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>每次开启技能时使已激活的【迅捷】层数+1（每回合至多叠加2层）",
-    "eliteTrait": "<战斗中>每次开启技能时使已激活的【迅捷】层数+2（每回合至多叠加4层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+1（每回合至多叠加2层）",
+    "eliteTrait": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+2（每回合至多叠加4层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "334767693842912b",
@@ -272,11 +278,13 @@
     "coreBondIds": [
       "bfbbd41354b9d6c7"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "7b627e62975cd226"
+    ],
     "traitType": "单次叠加",
-    "normalTrait": "<获得时>【叙拉古】层数+2",
-    "eliteTrait": "<获得时>【叙拉古】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<获得时>【叙拉古】层数+3",
+    "eliteTrait": "<获得时>【叙拉古】层数+6",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "44768f94b8514ba8",
@@ -291,9 +299,24 @@
       "7b627e62975cd226"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加1层）",
-    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加2层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+2（每回合至多叠加4层）",
+    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+4（每回合至多叠加8层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
+  },
+  {
+    "id": "a559670b5d4001e5",
+    "name": "镜匠",
+    "tier": 1,
+    "prototypeName": null,
+    "avatarPath": null,
+    "coreBondIds": [],
+    "additionalBondIds": [
+      "3c75b25b30ac658f"
+    ],
+    "traitType": "持续叠加",
+    "normalTrait": "<休整期结束时>使已激活的附加盟约层数+1",
+    "eliteTrait": "<休整期结束时>使已激活的附加盟约层数+1（此干员在整备区也生效）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "be5df630a60605b0",
@@ -304,11 +327,13 @@
     "coreBondIds": [
       "432e35397f3a2ac1"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "815e5f6dcb3dac13"
+    ],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【莱塔尼亚】层数+4",
-    "eliteTrait": "<休整期结束时>使已激活的【莱塔尼亚】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+3",
+    "eliteTrait": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+6",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a2b823efce4c98e3",
@@ -323,7 +348,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【伊比利亚】每叠加2层，本干员攻击力+1%",
     "eliteTrait": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力+1%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bb4164d7c1b447b5",
@@ -338,9 +363,9 @@
       "cdeb08838442c081"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+2（每回合至多叠加4层）",
-    "eliteTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+4（每回合至多叠加8层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+5（每回合至多叠加5层）",
+    "eliteTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+10（每回合至多叠加10层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "73fd0992e21fb8a9",
@@ -357,7 +382,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>每次开启技能时使身前一格干员回复2点技力",
     "eliteTrait": "<战斗中>每次开启技能时使身前一格干员回复4点技力",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "e259aeda59a4ed25",
@@ -374,7 +399,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【谢拉格】【精准】层数+4",
     "eliteTrait": "<获得时>【谢拉格】【精准】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "45c356eba8080bb5",
@@ -391,7 +416,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【卡西米尔】【不屈】层数+2（每场战斗至多叠加12层）",
     "eliteTrait": "<战斗中>部署时使已激活的【卡西米尔】【不屈】层数+4（每场战斗至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "9e1b21e546b0ef53",
@@ -407,9 +432,9 @@
       "3d5ab1bf0b23dfde"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+2（此干员在整备区也生效）",
-    "eliteTrait": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+4（此干员在整备区也生效）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+3（此干员在整备区也生效）",
+    "eliteTrait": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+6（此干员在整备区也生效）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5f5cd6348ef76dda",
@@ -422,9 +447,9 @@
     ],
     "additionalBondIds": [],
     "traitType": "整备能力",
-    "normalTrait": "<获得时>获得一次免费刷新",
-    "eliteTrait": "<获得时>获得两次免费刷新",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<获得时>获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）",
+    "eliteTrait": null,
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a6002137b182e7c5",
@@ -441,7 +466,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使已激活的【维多利亚】【奥术】层数+3",
     "eliteTrait": "<休整期结束时>使已激活的【维多利亚】【奥术】层数+6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "33e1121c47efa009",
@@ -455,9 +480,9 @@
     ],
     "additionalBondIds": [],
     "traitType": "作战能力",
-    "normalTrait": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
-    "eliteTrait": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<获得时>自身所属盟约层数+4（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
+    "eliteTrait": "<获得时>自身所属盟约层数+8（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "09db5f240ea1d635",
@@ -473,7 +498,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+3（每回合至多叠加6层）",
     "eliteTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+6（每回合至多叠加12层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a56f536a67e430f8",
@@ -488,7 +513,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使已激活的【坚守】层数+4",
     "eliteTrait": "<休整期结束时>使已激活的【坚守】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c7d3d32320a0d9d0",
@@ -504,7 +529,7 @@
     "traitType": "整备能力",
     "normalTrait": "<售出时>下回合额外获得1资金",
     "eliteTrait": "<售出时>下回合额外获得2资金",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bc6c6d241736fd35",
@@ -518,9 +543,9 @@
       "ff1d8cb95582c06e"
     ],
     "traitType": "整备能力",
-    "normalTrait": "<获得时>获得一件精准狙击镜",
-    "eliteTrait": "<获得时>获得两件精准狙击镜",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌",
+    "eliteTrait": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌，重复一次",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "47820bbdeb2465c7",
@@ -535,7 +560,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【投资人】层数+4",
     "eliteTrait": "<获得时>【投资人】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d9963c24b1e08b29",
@@ -547,10 +572,10 @@
     "additionalBondIds": [
       "13f97cb5baa4b5cb"
     ],
-    "traitType": "单次叠加",
-    "normalTrait": "<获得时>【不屈】层数+4",
-    "eliteTrait": "<获得时>【不屈】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "整备能力",
+    "normalTrait": "<休整期结束时>自身售出价格+1（自身售出价格至多为3）",
+    "eliteTrait": "<休整期结束时>自身售出价格+2（自身售出价格至多为6）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "2fa061c2bb6dd648",
@@ -565,22 +590,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使自身及身前一格干员已激活的盟约层数+2",
     "eliteTrait": "<休整期结束时>使自身及身前一格干员已激活的盟约层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
-  },
-  {
-    "id": "1da174508a783a20",
-    "name": "矩",
-    "tier": 2,
-    "prototypeName": null,
-    "avatarPath": "avatars/4fb468e2c2982dba6bbe0352.png",
-    "coreBondIds": [
-      "1fddc5a562ee1fbe"
-    ],
-    "additionalBondIds": [],
-    "traitType": "单次叠加",
-    "normalTrait": "<获得时>获得等同于当前调度中心等级的【炎】层数",
-    "eliteTrait": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "38dafd35770a394c",
@@ -595,7 +605,7 @@
     "traitType": "作战能力",
     "normalTrait": "只需两名本干员即可合成精锐",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "511b54e13a15ba43",
@@ -612,7 +622,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【伊比利亚】每叠加3层，本干员攻击力+1%",
     "eliteTrait": "<战斗中>【伊比利亚】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7a7975b70eba4abb",
@@ -623,11 +633,13 @@
     "coreBondIds": [
       "bde9bfb3a748e33c"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "73e912dcad85d7c1"
+    ],
     "traitType": "整备能力",
     "normalTrait": "购买价格为1",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "844bb88db241d56d",
@@ -639,10 +651,10 @@
     "additionalBondIds": [
       "7c519f93ee535d45"
     ],
-    "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【突袭】层数+3",
-    "eliteTrait": "<休整期结束时>使已激活的【突袭】层数+6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "整备能力",
+    "normalTrait": "售出价格为2",
+    "eliteTrait": "售出价格为4",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7ddde085509fec19",
@@ -652,12 +664,13 @@
     "avatarPath": "avatars/5717d02b41eaae0b721d28f1.png",
     "coreBondIds": [],
     "additionalBondIds": [
-      "7127b4d3dd34ca35"
+      "7127b4d3dd34ca35",
+      "3d5ab1bf0b23dfde"
     ],
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使当前已激活且层数最多的盟约层数+2（此干员在整备区也生效）",
     "eliteTrait": "<休整期结束时>使当前已激活且层数最多的盟约层数+4（此干员在整备区也生效）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d24cbe77bbadac86",
@@ -674,7 +687,24 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>每击倒一名敌人或我方干员使已激活的【阿戈尔】【助力】层数+3（每回合至多叠加9层）",
     "eliteTrait": "<战斗中>每击倒一名敌人或我方干员使已激活的【阿戈尔】【助力】层数+6（每回合至多叠加18层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
+  },
+  {
+    "id": "864bf2085a80d008",
+    "name": "截云",
+    "tier": 2,
+    "prototypeName": null,
+    "avatarPath": null,
+    "coreBondIds": [
+      "1fddc5a562ee1fbe"
+    ],
+    "additionalBondIds": [
+      "815e5f6dcb3dac13"
+    ],
+    "traitType": "单次叠加",
+    "normalTrait": "<获得时>获得等同于当前调度中心等级的【炎】层数",
+    "eliteTrait": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a090d3539453f823",
@@ -691,7 +721,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一件“莱塔尼亚小鼓”",
     "eliteTrait": "<获得时>获得两件“莱塔尼亚小鼓”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f4f45d88eb7a5c2d",
@@ -709,7 +739,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一件“迅捷作战粮”",
     "eliteTrait": "<获得时>获得两件“迅捷作战粮”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "99f6c6b1cc78be51",
@@ -726,7 +756,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<进入休整期时>场上每有一名【乌萨斯】干员，转化1层【乌萨斯】临时层数为固定层数",
     "eliteTrait": "<进入休整期时>场上每有一名【乌萨斯】干员，转化2层【乌萨斯】临时层数为固定层数",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "87835b7aa6bdd438",
@@ -738,12 +768,12 @@
       "830f950b1de7b094"
     ],
     "additionalBondIds": [
-      "13f97cb5baa4b5cb"
+      "ff1d8cb95582c06e"
     ],
     "traitType": "整备能力",
-    "normalTrait": "<休整期结束时>自身售出价格+1（自身售出价格至多为4）",
-    "eliteTrait": "<休整期结束时>自身售出价格+2（自身售出价格至多为8）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>自身售出价格+1（自身售出价格至多为4）\n（※售价为自身基础售价+该特质叠加次数×1）",
+    "eliteTrait": "<休整期结束时>自身售出价格+2（自身售出价格至多为8）\n（※售价为自身基础售价+该特质叠加次数×2，海沫合并为精锐状态时，继承初始状态海沫的特质叠加次数）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "b7e355906fb3bdd8",
@@ -760,7 +790,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格的层数",
     "eliteTrait": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "51156c7c5a1dae86",
@@ -777,7 +807,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【聚合】层数+2（每回合至多叠加16层）",
     "eliteTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【聚合】层数+4（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "6eb2daec042ff378",
@@ -789,10 +819,10 @@
       "74ee6ba0f38f7239"
     ],
     "additionalBondIds": [],
-    "traitType": "单次叠加",
-    "normalTrait": "<获得时> 【谢拉格】层数+1（每次触发后升级，至多叠加12层）",
-    "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "作战能力",
+    "normalTrait": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷",
+    "eliteTrait": "<战斗中>对每名敌人首次造成伤害时使目标陷入8秒寒冷",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "581cc1c64fc2e082",
@@ -809,7 +839,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一件“谢拉格不融冰”",
     "eliteTrait": "<获得时>获得两件“谢拉格不融冰”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7f31bafbafe7c595",
@@ -821,12 +851,13 @@
       "74ee6ba0f38f7239"
     ],
     "additionalBondIds": [
-      "3c75b25b30ac658f"
+      "3c75b25b30ac658f",
+      "758dc22908d4a313"
     ],
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人进入冻结使已激活的【谢拉格】层数+1（每回合至多叠加16层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人进入冻结使已激活的【谢拉格】层数+2（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "af0179a72f937813",
@@ -843,7 +874,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>部署时【阿戈尔】盟约每叠加20层，使自身及周围四格的干员攻击速度+1，持续30秒",
     "eliteTrait": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击速度+1，持续30秒",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "90138b4abf1a0760",
@@ -860,7 +891,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【阿戈尔】层数+4（每场战斗至多叠加8层）",
     "eliteTrait": "<战斗中>部署时使已激活的【阿戈尔】层数+8（每场战斗至多叠加16层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "ef4fc941e64440c0",
@@ -877,7 +908,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使自身已激活的盟约层数+3（每场战斗至多叠加9层）",
     "eliteTrait": "<战斗中>部署时使自身已激活的盟约层数+6（每场战斗至多叠加18层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "b026a735707147df",
@@ -891,10 +922,10 @@
     "additionalBondIds": [
       "758dc22908d4a313"
     ],
-    "traitType": "整备能力",
-    "normalTrait": "<获得时> 获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）",
-    "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "单次叠加",
+    "normalTrait": "<获得时>自身所属盟约层数+6（无需激活盟约）",
+    "eliteTrait": "<获得时>自身所属盟约层数+12（无需激活盟约）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7f90b1c018fd3041",
@@ -911,7 +942,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）；\n每击倒一名敌人使已激活的【叙拉古】【精准】层数+2（每回合至多叠加8层）",
     "eliteTrait": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）；\n每击倒一名敌人使已激活的【叙拉古】【精准】层数+4（每回合至多叠加16层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "8b370550d678a195",
@@ -929,7 +960,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "01762c5adc4a356f",
@@ -945,7 +976,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<进入休整期时>使自身及身前一格干员已激活的盟约层数+3",
     "eliteTrait": "<进入休整期时>使自身及身前一格干员已激活的盟约层数+6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "da86cbed70048d66",
@@ -960,7 +991,7 @@
     "traitType": "整备能力",
     "normalTrait": "<售出时>进行一次I阶干员的免费特殊招募\n本干员合成为精锐状态后，上述特殊招募变为V阶干员",
     "eliteTrait": "<售出时>进行一次V阶干员的免费特殊招募",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4ceaa2d1c16168c4",
@@ -976,7 +1007,7 @@
     "traitType": "整备能力",
     "normalTrait": "<售出时>随机获得一名当前人数最多盟约的干员（不高于当前调度中心等级；无法获得自身）",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d19e928dd3ed11ef",
@@ -992,22 +1023,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>同一行每有1名干员，使已激活的【坚守】【助力】层数+2",
     "eliteTrait": "<休整期结束时>同一行每有1名干员，使已激活的【坚守】【助力】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
-  },
-  {
-    "id": "364ace5819ab9b55",
-    "name": "乌有",
-    "tier": 3,
-    "prototypeName": null,
-    "avatarPath": "avatars/396afb509313b52b9e2a8035.png",
-    "coreBondIds": [
-      "1fddc5a562ee1fbe"
-    ],
-    "additionalBondIds": [],
-    "traitType": "整备能力",
-    "normalTrait": "<获得时>获得一枚“盟约之币”",
-    "eliteTrait": "<获得时>获得两枚“盟约之币”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "ecce336edd347aef",
@@ -1024,7 +1040,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场，并使整备区干员的当前再部署时间-30%",
     "eliteTrait": "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场，并使整备区干员的当前再部署时间-60%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "57e1eac4553f7277",
@@ -1041,7 +1057,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一件维式重锤，小概率获得特殊维式重锤",
     "eliteTrait": "<获得时>获得一件特殊维式重锤，小概率获得终极维式重锤",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bf921bca65bb942e",
@@ -1056,7 +1072,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>攻击力和生命上限+20%",
     "eliteTrait": "<战斗中>攻击力和生命上限+40%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7a61cd9ec395ae97",
@@ -1071,7 +1087,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>自身被击倒或与傀儡发生替换时使已激活的【不屈】层数+2（每回合至多叠加10层）",
     "eliteTrait": "<战斗中>自身被击倒或与傀儡发生替换时使已激活的【不屈】层数+4（每回合至多叠加20层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "8808453ee9c3843a",
@@ -1086,7 +1102,7 @@
     "traitType": "整备能力",
     "normalTrait": "购买价格为1",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "35207ec6ce88d043",
@@ -1103,7 +1119,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一件乌萨斯呼吸器",
     "eliteTrait": "<获得时>获得两件乌萨斯呼吸器",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bf50cc568cb3c485",
@@ -1119,7 +1135,22 @@
     "traitType": "持续叠加",
     "normalTrait": "<进入休整期时>使自身及身后一格干员已激活的盟约层数+3",
     "eliteTrait": "<进入休整期时>使自身及身后一格干员已激活的盟约层数+6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
+  },
+  {
+    "id": "e559d9dfd4c185c7",
+    "name": "诗怀雅",
+    "tier": 3,
+    "prototypeName": null,
+    "avatarPath": null,
+    "coreBondIds": [
+      "1fddc5a562ee1fbe"
+    ],
+    "additionalBondIds": [],
+    "traitType": "整备能力",
+    "normalTrait": "<获得时>获得一枚“盟约之币”",
+    "eliteTrait": "<获得时>获得两枚“盟约之币”",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c4470c623ce65dd5",
@@ -1130,13 +1161,11 @@
     "coreBondIds": [
       "432e35397f3a2ac1"
     ],
-    "additionalBondIds": [
-      "815e5f6dcb3dac13"
-    ],
+    "additionalBondIds": [],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）",
-    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加14层）",
+    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加28层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5c1e03aae4f0175b",
@@ -1153,7 +1182,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【莱塔尼亚】【奥术】每叠加2层，本干员技力自然回复速度+0.02/秒，攻击力+1%",
     "eliteTrait": "<战斗中>【莱塔尼亚】【奥术】每叠加1层，本干员技力自然回复速度+0.02/秒，攻击力+1%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f4b05ef4d094cc86",
@@ -1170,7 +1199,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+4（每场战斗至多叠加12层）",
     "eliteTrait": "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+8（每场战斗至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "3e1c401de41f39f8",
@@ -1181,13 +1210,11 @@
     "coreBondIds": [
       "bde9bfb3a748e33c"
     ],
-    "additionalBondIds": [
-      "73e912dcad85d7c1"
-    ],
+    "additionalBondIds": [],
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【乌萨斯】每叠加2层，本干员攻击速度+1",
     "eliteTrait": "<战斗中>【乌萨斯】每叠加1层，本干员攻击速度+1",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d19cff18fecc0b49",
@@ -1204,7 +1231,7 @@
     "traitType": "整备能力",
     "normalTrait": "售出价格为3",
     "eliteTrait": "售出价格为6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "b0dc7b715636ed56",
@@ -1221,7 +1248,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗结束时>每有一名存活的我方干员，使已激活的【伊比利亚】【聚合】层数+1",
     "eliteTrait": "<战斗结束时>每有一名存活的我方干员，使已激活的【伊比利亚】【聚合】层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "240d24ba0fb0781c",
@@ -1232,13 +1259,11 @@
     "coreBondIds": [
       "1fddc5a562ee1fbe"
     ],
-    "additionalBondIds": [
-      "cdeb08838442c081"
-    ],
+    "additionalBondIds": [],
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数+1（每回合至多叠加8层）",
     "eliteTrait": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数+2（每回合至多叠加16层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "2c2dd12c75cd6f80",
@@ -1253,9 +1278,9 @@
       "13f97cb5baa4b5cb"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）",
-    "eliteTrait": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+8（每回合至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）",
+    "eliteTrait": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+12（每回合至多叠加24层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "70e85bf9d35500f0",
@@ -1266,13 +1291,11 @@
     "coreBondIds": [
       "74ee6ba0f38f7239"
     ],
-    "additionalBondIds": [
-      "758dc22908d4a313"
-    ],
+    "additionalBondIds": [],
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一次特殊刷新，下次刷新至少出现一名谢拉格干员",
     "eliteTrait": "<获得时>获得一次特殊刷新，下次刷新至少出现两名谢拉格干员",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "ba02fae4126fb0f1",
@@ -1283,13 +1306,11 @@
     "coreBondIds": [
       "ed8adb775b1976c8"
     ],
-    "additionalBondIds": [
-      "13f97cb5baa4b5cb"
-    ],
+    "additionalBondIds": [],
     "traitType": "作战能力",
     "normalTrait": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复5点技力",
     "eliteTrait": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复10点技力",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4ed63e66e8ee9ee9",
@@ -1306,7 +1327,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【阿戈尔】盟约每叠加20层，自身及周围四格干员每次造成伤害时使目标移动速度-1%，持续3秒",
     "eliteTrait": "<战斗中>【阿戈尔】盟约每叠加10层，自身及周围四格干员每次造成伤害时使目标移动速度-1%，持续3秒",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a40433335a3fbe1c",
@@ -1323,7 +1344,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使攻击范围内及整备区中的干员再部署时间-3秒",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使攻击范围内及整备区中的干员再部署时间-6秒",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "600741f2e5c8c99b",
@@ -1338,7 +1359,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力+10、基础生命上限+50",
     "eliteTrait": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力+20、基础生命上限+100",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4d0c072bbc78164c",
@@ -1355,7 +1376,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>场上每有一名携带装备的干员，使已激活的【维多利亚】【坚守】层数+2",
     "eliteTrait": "<休整期结束时>场上每有一名携带装备的干员，使已激活的【维多利亚】【坚守】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "680d99ce4ef67436",
@@ -1372,7 +1393,7 @@
     "traitType": "整备能力",
     "normalTrait": "<进入休整期时>使自身携带的装备变为精锐版本",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "fcb2a50e71ce6644",
@@ -1389,7 +1410,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【叙拉古】【不屈】每叠加3层，本干员攻击力+1%",
     "eliteTrait": "<战斗中>【叙拉古】【不屈】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7b6c5400337f31e1",
@@ -1401,10 +1422,10 @@
     "additionalBondIds": [
       "758dc22908d4a313"
     ],
-    "traitType": "作战能力",
-    "normalTrait": "<战斗中>【迅捷】每叠加3层，本干员攻击力+1%",
-    "eliteTrait": "<战斗中>【迅捷】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "持续叠加",
+    "normalTrait": "<休整期结束时>使已激活的【迅捷】层数+12",
+    "eliteTrait": "<休整期结束时>使已激活的【迅捷】层数+24",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "19f03351aba6f10a",
@@ -1418,9 +1439,9 @@
       "815e5f6dcb3dac13"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加12层）",
-    "eliteTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加8层）",
+    "eliteTrait": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加16层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "02b71c2d0ed25193",
@@ -1435,7 +1456,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "2fefba4ff2399b79",
@@ -1450,7 +1471,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使整备区每名干员已激活的盟约层数+1",
     "eliteTrait": "<休整期结束时>使整备区每名干员已激活的盟约层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7ee9b5a7f93db059",
@@ -1465,7 +1486,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>部署时使已激活的【突袭】层数+4（每回合至多叠加16层）",
     "eliteTrait": "<战斗中>部署时使已激活的【突袭】层数+8（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "065ad88b745b64f3",
@@ -1481,7 +1502,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗结束时>每有一名存活的我方干员，使自身已激活的盟约层数+1",
     "eliteTrait": "<战斗结束时>每有一名存活的我方干员，使自身已激活的盟约层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "1f06f6bd0d468835",
@@ -1498,7 +1519,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【炎】【灵巧】层数+6",
     "eliteTrait": "<获得时>【炎】【灵巧】层数+12",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "1cef9a98e66aed22",
@@ -1515,7 +1536,7 @@
     "traitType": "整备能力",
     "normalTrait": "<进入休整期时>获得1件“盟约之币”或“萨尔贡浓茶”，有小概率发现“拟态物质”",
     "eliteTrait": "<进入休整期时>获得2件“盟约之币”或“萨尔贡浓茶”，有小概率发现“拟态物质”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "3eec1da1ddf12a49",
@@ -1532,7 +1553,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>本回合每进行过1次刷新，使已激活的【叙拉古】层数+2（每回合至多叠加8层），【奇迹】层数+1（每回合至多叠加4层）",
     "eliteTrait": "<休整期结束时>本回合每进行过1次刷新，使已激活的【叙拉古】层数+4（每回合至多叠加16层），【奇迹】层数+2（每回合至多叠加8层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "8b33d8c192c7f701",
@@ -1548,7 +1569,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗开始时>使身前一格干员获得特质“<开启技能时>使自身已激活的盟约层数+1（每回合至多叠加7层）”",
     "eliteTrait": "<战斗开始时>使身前一格干员获得特质“<开启技能时>使自身已激活的盟约层数+2（每回合至多叠加14层）”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a4c321475f6515bf",
@@ -1563,7 +1584,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时><休整期开始时>使已激活的【远见】层数+3",
     "eliteTrait": "<休整期结束时><休整期开始时>使已激活的【远见】层数+6",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c9786eff74c9221a",
@@ -1581,7 +1602,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【聚合】层数+2（每场战斗至多叠加20层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【聚合】层数+4（每场战斗至多叠加40层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f770c760fd2aff7b",
@@ -1598,7 +1619,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【乌萨斯】【奇迹】每叠加10层，本干员技力自然回复速度+0.1/秒，攻击力+1%",
     "eliteTrait": "<战斗中>【乌萨斯】【奇迹】每叠加10层，本干员技力自然回复速度+0.2/秒，攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "9b692afcd02b4f46",
@@ -1609,11 +1630,13 @@
     "coreBondIds": [
       "830f950b1de7b094"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "7b627e62975cd226"
+    ],
     "traitType": "作战能力",
-    "normalTrait": "<战斗中>周围12格每有一名敌人被击倒自身回复3点技力",
-    "eliteTrait": "<战斗中>周围12格每有一名敌人被击倒自身回复6点技力",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>【伊比利亚】每叠加2层，本干员攻击力+1%",
+    "eliteTrait": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力+1%",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "b50eafc8c960d38b",
@@ -1628,9 +1651,9 @@
       "73e912dcad85d7c1"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）",
-    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格的层数（每回合至多叠加16层）",
+    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加32层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "cac66eed4431751d",
@@ -1647,7 +1670,7 @@
     "traitType": "单次叠加",
     "normalTrait": "<获得时>【炎】层数+8，【远见】层数+4",
     "eliteTrait": "<获得时>【炎】层数+16，【远见】层数+8",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "09c59c14b38a6f4e",
@@ -1664,7 +1687,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>周围八格每有一名敌人或干员进入沉睡或眩晕时使自身及身后一格干员已激活的盟约层数+1（每回合至多叠加9层）",
     "eliteTrait": "<战斗中>周围八格每有一名敌人或干员进入沉睡或眩晕时使自身及身后一格干员已激活的盟约层数+2（每回合至多叠加18层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "659eedf6320f7dde",
@@ -1681,7 +1704,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人陷入冻结自身回复1点技力，并使已激活的【谢拉格】层数+1（每回合至多叠加24层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人冻结自身回复2点技力，并使已激活的【谢拉格】层数+2（每回合至多叠加48层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "e9ed89ba36a4b04d",
@@ -1697,9 +1720,9 @@
       "3ede97245872e27c"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
-    "eliteTrait": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
+    "eliteTrait": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "23e9de69f24836cf",
@@ -1714,7 +1737,7 @@
     "traitType": "整备能力",
     "normalTrait": "<进入休整期时>若同一行有3名干员，获得1个幽灵鲨、安哲拉、深巡或斯卡蒂",
     "eliteTrait": "<进入休整期时>获得1个幽灵鲨、安哲拉、深巡或斯卡蒂",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "8b602daaa5b0d917",
@@ -1729,7 +1752,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>部署时【阿戈尔】盟约每叠加20层，使自身及周围四格的干员攻击力+1%，持续30秒",
     "eliteTrait": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击力+1%，持续30秒",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7a7ddc2fefaf39b5",
@@ -1747,7 +1770,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>场上其他与自身拥有相同盟约的干员在本回合战斗期的叠层上限+7",
     "eliteTrait": "<战斗中>场上其他与自身拥有相同盟约的干员在本回合战斗期的叠层上限+14",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "0a959ad7c50281d6",
@@ -1758,11 +1781,13 @@
     "coreBondIds": [
       "bfbbd41354b9d6c7"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "a4768faecb385ed9"
+    ],
     "traitType": "特异化",
     "normalTrait": "<进入休整期时>触发身前一格的其他干员的“获得时”类效果",
     "eliteTrait": "<进入休整期时>触发身前两格的其他干员的“获得时”类效果",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f9eb5095a0b8aade",
@@ -1777,9 +1802,9 @@
       "7c519f93ee535d45"
     ],
     "traitType": "作战能力",
-    "normalTrait": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+1%",
-    "eliteTrait": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+1%",
+    "eliteTrait": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+2%",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5170afa8d43afe63",
@@ -1796,7 +1821,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>场上每有一名不同阶的【维多利亚】干员，使已激活的【维多利亚】【奇迹】层数+2",
     "eliteTrait": "<休整期结束时>场上每有一名不同阶的【维多利亚】干员，使已激活的【维多利亚】【奇迹】层数+4",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d3ea9a2750dbaf44",
@@ -1812,7 +1837,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使已激活的【精准】【助力】层数+10",
     "eliteTrait": "<休整期结束时>使已激活的【精准】【助力】层数+20",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "8e454d738336643f",
@@ -1825,10 +1850,10 @@
       "ff1d8cb95582c06e",
       "13f97cb5baa4b5cb"
     ],
-    "traitType": "作战能力",
-    "normalTrait": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+1%",
-    "eliteTrait": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "持续叠加",
+    "normalTrait": "<休整期结束时>使自身已激活的盟约层数+12",
+    "eliteTrait": "<休整期结束时>使自身已激活的盟约层数+24",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "e6d3f91c21facad6",
@@ -1844,7 +1869,7 @@
     "traitType": "特异化",
     "normalTrait": "身前一格干员若为“休整期结束时”特质，本干员的特质与其相同",
     "eliteTrait": null,
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5e1f27c4dbfbc290",
@@ -1854,12 +1879,13 @@
     "avatarPath": "avatars/45a91faadbc1bce42524c419.png",
     "coreBondIds": [],
     "additionalBondIds": [
-      "73e912dcad85d7c1"
+      "73e912dcad85d7c1",
+      "758dc22908d4a313"
     ],
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时> 本回合每消耗3资金，使已激活的【奥术】层数+2（每回合至多叠加18层）",
     "eliteTrait": "<休整期结束时> 本回合每消耗3资金，使已激活的【奥术】层数+4（每回合至多叠加36层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "5c45e70a6efda343",
@@ -1873,10 +1899,10 @@
     "additionalBondIds": [
       "3ede97245872e27c"
     ],
-    "traitType": "作战能力",
-    "normalTrait": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+1%",
-    "eliteTrait": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "整备能力",
+    "normalTrait": "<休整期结束时>使下个休整期额外获得1资金（此特质在整备区也生效）",
+    "eliteTrait": "<休整期结束时>使下个休整期额外获得2资金（此特质在整备区也生效）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d789870a30817873",
@@ -1891,7 +1917,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>周围八格干员每场战斗的叠层上限+30%",
     "eliteTrait": "<战斗中>周围八格干员每场战斗的叠层上限+60%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bb2c4c13632e1b3f",
@@ -1906,7 +1932,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【投资人】层数+2（每回合至多叠加16层）",
     "eliteTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【投资人】层数+4（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "bd4bab4b4387be10",
@@ -1921,7 +1947,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>攻击力和生命上限+60%",
     "eliteTrait": "<战斗中>攻击力和生命上限+120%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "0ea2c524be3b9fd2",
@@ -1938,7 +1964,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数+4（每回合至多叠加16层）",
     "eliteTrait": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数+8（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c8be6b8933806e95",
@@ -1953,9 +1979,9 @@
       "758dc22908d4a313"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+1",
-    "eliteTrait": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+2，【迅捷】层数+1",
+    "eliteTrait": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+4，【迅捷】层数+2",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "a66df6885071e563",
@@ -1970,9 +1996,9 @@
       "758dc22908d4a313"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）",
-    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+1（每场战斗至多叠加16层），【迅捷】层数+1（每场战斗至多叠加8层）",
+    "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+2（每场战斗至多叠加32层），【迅捷】层数+2（每场战斗至多叠加16层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "9bb713e8b277faae",
@@ -1987,7 +2013,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>身前一格干员提升盟约层数时，每次提升的层数额外+1（不受叠层上限影响）",
     "eliteTrait": "<战斗中>身前一格干员提升盟约层数时，每次提升的层数额外+2（不受叠层上限影响）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "448dfd1cedfdefe9",
@@ -2002,9 +2028,9 @@
       "758dc22908d4a313"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+12",
-    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+24",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+16",
+    "eliteTrait": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+32",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f66c9142a611a386",
@@ -2022,7 +2048,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人触发元素损伤爆发使已激活的【炎】【维多利亚】层数+1（每回合至多叠加12层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人触发元素损伤爆发使已激活的【炎】【维多利亚】层数+2（每回合至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "e12cecc7982546b0",
@@ -2039,7 +2065,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名我方干员部署使已激活的【阿戈尔】层数+2（每场战斗至多叠加20层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名我方干员部署使已激活的【阿戈尔】层数+4（每场战斗至多叠加40层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "b88cd17cc5277e80",
@@ -2054,7 +2080,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗开始时>【阿戈尔】盟约每叠加20层，使场上所有敌人侵蚀损伤冷却恢复速度+1%",
     "eliteTrait": "<战斗开始时>【阿戈尔】盟约每叠加10层，使场上所有敌人侵蚀损伤冷却恢复速度+1%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "f667fe4499d5fe01",
@@ -2071,7 +2097,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>被击倒时召唤整备区最右侧的【卡西米尔】【突袭】干员上场，并使自身及被召唤干员已激活的盟约层数+6（每名干员每回合至多叠加12层）",
     "eliteTrait": "<战斗中>被击倒时召唤整备区最右侧的【卡西米尔】【突袭】干员上场，并使自身及被召唤干员已激活的盟约层数+12（每名干员每回合至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "abbf73fa081c967c",
@@ -2082,11 +2108,13 @@
     "coreBondIds": [
       "bfbbd41354b9d6c7"
     ],
-    "additionalBondIds": [],
+    "additionalBondIds": [
+      "73e912dcad85d7c1"
+    ],
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>每击倒一名敌人使已激活的【叙拉古】层数+2（每场战斗至多叠加20层）\n（晋升为精锐状态时，使所有【叙拉古】干员获得此效果）",
     "eliteTrait": "<战斗中>所有【叙拉古】干员每击倒一名敌人使已激活的【叙拉古】层数+4（每场战斗至多叠加40层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4cc721a03a39b409",
@@ -2101,7 +2129,7 @@
     "traitType": "整备能力",
     "normalTrait": "<进入休整期时>获得一件随机装备（不高于当前调度中心等级）",
     "eliteTrait": "<进入休整期时>获得两件随机装备（不高于当前调度中心等级）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "23f87a912c205d86",
@@ -2117,7 +2145,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<获得时>【奥术】层数+10，【远见】层数+5\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度+1",
     "eliteTrait": "<获得时>【奥术】层数+20，【远见】层数+10\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度+2",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "82c8f3581c7a27b5",
@@ -2132,7 +2160,7 @@
     "traitType": "作战能力",
     "normalTrait": "<战斗中>【萨尔贡】每叠加5层，本干员攻击力+1%",
     "eliteTrait": "<战斗中>【萨尔贡】每叠加5层，本干员攻击力+2%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c786469de571b72a",
@@ -2148,7 +2176,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数+4（每回合至多叠加20层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数+8（每回合至多叠加40层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "4d9eee290e373fd1",
@@ -2164,7 +2192,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【聚合】【奇迹】层数+1（每回合至多叠加12层）",
     "eliteTrait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【聚合】【奇迹】层数+2（每回合至多叠加24层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c50827018ee18103",
@@ -2179,7 +2207,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使已激活的核心盟约层数+10",
     "eliteTrait": "<休整期结束时>使已激活的核心盟约层数+20",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "25ae20624390342c",
@@ -2193,9 +2221,9 @@
       "13f97cb5baa4b5cb"
     ],
     "traitType": "持续叠加",
-    "normalTrait": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
-    "eliteTrait": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>部署时使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
+    "eliteTrait": "<战斗中>部署时使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d9211bb8d66a8b2a",
@@ -2209,10 +2237,10 @@
       "432e35397f3a2ac1"
     ],
     "additionalBondIds": [],
-    "traitType": "作战能力",
-    "normalTrait": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加6层，本干员技力自然回复速度+0.01/秒，生命上限+1%",
-    "eliteTrait": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加3层，本干员技力自然回复速度+0.01/秒，生命上限+1%",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "traitType": "持续叠加",
+    "normalTrait": "<获得时>自身所属盟约层数+8（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
+    "eliteTrait": "<获得时>自身所属盟约层数+16（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "7ae20821268c6c7d",
@@ -2228,7 +2256,7 @@
     "traitType": "整备能力",
     "normalTrait": "<进入休整期时>若同一行至少有三名干员，获得一名当前人数最多盟约的干员",
     "eliteTrait": "<进入休整期时>获得一名当前人数最多盟约的干员",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "53fad9ae730d87b0",
@@ -2246,7 +2274,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至4层；在场6名不同【乌萨斯】干员时，提升至6层",
     "eliteTrait": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "190331b6888997c8",
@@ -2263,7 +2291,7 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【奥术】层数+2（每回合至多叠加24层）",
     "eliteTrait": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【奥术】层数+4（每回合至多叠加48层）",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "d5bb96ec585f592e",
@@ -2273,12 +2301,13 @@
     "avatarPath": "avatars/0113bc9e596c46015b6e4e37.png",
     "coreBondIds": [],
     "additionalBondIds": [
-      "815e5f6dcb3dac13"
+      "815e5f6dcb3dac13",
+      "758dc22908d4a313"
     ],
     "traitType": "作战能力",
-    "normalTrait": "<战斗中>【精准】每叠加4层，本干员技力自然回复速度+0.01/秒",
-    "eliteTrait": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度+0.01/秒",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "normalTrait": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+1%",
+    "eliteTrait": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+2%",
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "dd505aae04ffaa34",
@@ -2293,7 +2322,7 @@
     "traitType": "整备能力",
     "normalTrait": "<获得时>获得一个“变形同构体”",
     "eliteTrait": "<获得时>获得两个“变形同构体”",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   },
   {
     "id": "c60fae610eca438c",
@@ -2309,6 +2338,6 @@
     "traitType": "持续叠加",
     "normalTrait": "<休整期结束时>使自身以及身前一格干员已激活的盟约层数+9",
     "eliteTrait": "<休整期结束时>使自身以及身前一格干员已激活的盟约层数+18",
-    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95"
+    "sourceUrl": "https://prts.wiki/w/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%C2%B7%E8%A7%84%E7%A8%8B/PRTS%E7%9B%9F%E7%BA%A6%E8%AE%B0%E5%BD%95/%E5%B9%B2%E5%91%98%E6%95%B0%E6%8D%AE%E5%BA%93"
   }
 ]

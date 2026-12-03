@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""Download one configured MediaWiki revision and atomically replace a validated snapshot."""
+"""Download configured MediaWiki pages and replace a validated snapshot."""
 import argparse, datetime, hashlib, json, re, sys, tempfile, time, urllib.parse, urllib.request
 from pathlib import Path
 from validate_data import validate
 ROOT = Path(__file__).resolve().parent.parent
 
 def templates(text, name):
-    prefix = '{{' + name + '|'; start = 0
+    prefix = re.compile(r'\{\{' + re.escape(name) + r'\s*\|'); start = 0
     while True:
-        i = text.find(prefix, start)
-        if i < 0: return
+        match = prefix.search(text, start)
+        if not match: return
+        i = match.start()
         depth = 1; j = i + 2
         while j < len(text) and depth:
             if text[j:j+2] == '{{': depth += 1; j += 2
@@ -53,6 +54,7 @@ def clean(s):
 def ident(name): return hashlib.sha256(name.encode()).hexdigest()[:16]
 
 def parse(text, config, revision):
+    text = re.sub(r'<!--.*?-->', '', text, flags=re.S)
     url=config['wikiBaseUrl']+'/w/'+urllib.parse.quote(config['wikiPageTitle'], safe='/:')
     bonds=[]; names={}
     for pos, raw in templates(text,'卫戍协议/盟约'):
@@ -82,20 +84,67 @@ def parse(text, config, revision):
     meta={'datasetId':config['datasetId'],'displayName':config['displayName'],'sourcePages':[{'url':url,'revisionId':revision}],'fetchedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'parserVersion':'1.0','counts':{'bonds':len(bonds),'operators':len(operators),'missingAvatars':len(operators)}}
     return bonds,operators,meta
 
+def source_url(config, title):
+    return config['wikiBaseUrl']+'/w/'+urllib.parse.quote(title, safe='/:')
+
+
+def parse_responses(responses, config):
+    """Check page identity and revision before combining this dataset's sources."""
+    titles = config.get('wikiPageTitles') or [config['wikiPageTitle']]
+    pages = {}
+    for response in responses:
+        if 'error' in response:
+            raise ValueError('MediaWiki API error: '+str(response['error']))
+        for page in response['query']['pages'].values():
+            title = page.get('title')
+            if title not in titles or title in pages:
+                raise ValueError('Unexpected or duplicate source page: '+str(title))
+            if 'missing' in page or not page.get('revisions'):
+                raise ValueError('Missing source revision: '+title)
+            revision = page['revisions'][0]
+            if not isinstance(revision.get('revid'), int) or revision['revid'] <= 0:
+                raise ValueError('Invalid source revision: '+title)
+            pages[title] = revision
+    if set(pages) != set(titles):
+        raise ValueError('Missing configured source pages')
+    texts = [pages[title]['slots']['main']['*'] for title in titles]
+    if len(titles) == 2:
+        if not list(templates(texts[0], '卫戍协议/盟约')) or list(templates(texts[0], '卫戍协议/参战干员')):
+            raise ValueError('Invalid bond source page')
+        if not list(templates(texts[1], '卫戍协议/参战干员')) or list(templates(texts[1], '卫戍协议/盟约')):
+            raise ValueError('Invalid operator source page')
+    bonds, operators, meta = parse('\n'.join(texts), config, pages[titles[0]]['revid'])
+    meta['sourcePages'] = [{'url':source_url(config, title), 'revisionId':pages[title]['revid']} for title in titles]
+    meta['parserVersion'] = '1.1'
+    for records, title in ((bonds, titles[0]), (operators, titles[-1])):
+        for record in records:
+            record['sourceUrl'] = source_url(config, title)
+    if {o['tier'] for o in operators} != set(range(1, 7)):
+        raise ValueError('Source is missing operator tiers')
+    return bonds, operators, meta
+
+
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--config',default='config/data-source.json'); ap.add_argument('--response',help='Read a previously downloaded API response for reproducible parsing'); args=ap.parse_args()
-    config=json.loads((ROOT/args.config).read_text()); params=urllib.parse.urlencode({'action':'query','prop':'revisions','rvprop':'ids|content','rvslots':'main','format':'json','titles':config['wikiPageTitle']})
-    if args.response: data=json.loads(Path(args.response).read_text())
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--config',default='config/data-source.json')
+    ap.add_argument('--response',action='append',help='Saved API response; repeat for each source page')
+    ap.add_argument('--dry-run',action='store_true',help='Parse and validate without changing files')
+    args=ap.parse_args()
+    config=json.loads((ROOT/args.config).read_text())
+    if args.response:
+        responses=[json.loads(Path(path).read_text()) for path in args.response]
     else:
-        req=urllib.request.Request(config['wikiBaseUrl']+'/api.php?'+params,headers={'User-Agent':'SweepLookup/1.0 (local static reference; contact site maintainer)'})
+        titles=config.get('wikiPageTitles') or [config['wikiPageTitle']]
+        params=urllib.parse.urlencode({'action':'query','prop':'revisions','rvprop':'ids|content','rvslots':'main','format':'json','titles':'|'.join(titles)})
+        req=urllib.request.Request(config['wikiBaseUrl']+'/api.php?'+params,headers={'User-Agent':'SweepLookup/1.1 (local static reference; contact site maintainer)'})
         for attempt in range(3):
             try:
-                with urllib.request.urlopen(req,timeout=30) as r: data=json.load(r)
+                with urllib.request.urlopen(req,timeout=30) as r: responses=[json.load(r)]
                 break
             except Exception:
                 if attempt==2: raise
                 time.sleep(2**attempt)
-    page=next(iter(data['query']['pages'].values())); rev=page['revisions'][0]; text=rev['slots']['main']['*']; bonds,operators,meta=parse(text,config,rev['revid'])
+    bonds,operators,meta=parse_responses(responses,config)
     # Carry forward successfully verified local images by stable ID; a later image sync refreshes mappings.
     previous_meta=ROOT/'public/data/metadata.json'
     same_dataset=previous_meta.exists() and json.loads(previous_meta.read_text()).get('datasetId') == config['datasetId']
@@ -109,6 +158,8 @@ def main():
     meta['counts']['missingAvatars']=sum(not o.get('avatarPath') for o in operators)
     errors=validate(bonds,operators,meta)
     if errors: raise ValueError('; '.join(errors))
+    if args.dry_run:
+        print(json.dumps(meta,ensure_ascii=False,indent=2)); return
     target=ROOT/'public/data'; target.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=target) as d:
         for name,obj in [('bonds',bonds),('operators',operators),('metadata',meta)]: (Path(d)/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')

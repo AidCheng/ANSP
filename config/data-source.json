@@ -1,1 +1,10 @@
-{"datasetId":"protocol","displayName":"卫戍协议·规程","wikiPageTitle":"卫戍协议·规程/PRTS盟约记录","wikiBaseUrl":"https://prts.wiki","revisionId":null}
+{
+  "datasetId": "protocol",
+  "displayName": "卫戍协议·规程",
+  "wikiPageTitle": "卫戍协议·规程/PRTS盟约记录",
+  "wikiBaseUrl": "https://prts.wiki",
+  "wikiPageTitles": [
+    "卫戍协议·规程/PRTS盟约记录/盟约报告",
+    "卫戍协议·规程/PRTS盟约记录/干员数据库"
+  ]
+}
